@@ -2,6 +2,48 @@
 
 All notable changes to this project will be documented in this file. See [changelogen](https://github.com/unjs/changelogen) for commit guidelines.
 
+## v3.0.1
+
+[compare changes](https://github.com/chantouchsek/typeorm-naming-strategy/compare/v3.0.0...v3.0.1)
+
+### 🩹 Fixes
+
+- **deps:** Bump actions/stale from 10.3.0 to 10.4.0 ([9bb008d](https://github.com/chantouchsek/typeorm-naming-strategy/commit/9bb008d))
+- **deps:** Bump actions/setup-node from 6.4.0 to 7.0.0 ([9a346af](https://github.com/chantouchsek/typeorm-naming-strategy/commit/9a346af))
+- **deps:** Bump actions/checkout from 7.0.0 to 7.0.1 ([c36c2c4](https://github.com/chantouchsek/typeorm-naming-strategy/commit/c36c2c4))
+- **deps:** Bump actions/stale from 10.4.0 to 11.0.0 ([d7794ca](https://github.com/chantouchsek/typeorm-naming-strategy/commit/d7794ca))
+- **deps:** Bump actions/setup-node from 7.0.0 to 7.1.0 ([150854d](https://github.com/chantouchsek/typeorm-naming-strategy/commit/150854d))
+- **deps:** Bump the npm_and_yarn group across 1 directory with 9 updates ([9745098](https://github.com/chantouchsek/typeorm-naming-strategy/commit/9745098))
+
+### 🏡 Chore
+
+- **deps-dev:** Bump lint-staged from 17.1.1 to 17.2.0 ([c274d84](https://github.com/chantouchsek/typeorm-naming-strategy/commit/c274d84))
+- **deps-dev:** Bump lint-staged from 17.2.0 to 17.3.0 ([81c2072](https://github.com/chantouchsek/typeorm-naming-strategy/commit/81c2072))
+- **deps-dev:** Bump @antfu/eslint-config from 9.2.0 to 9.3.0 ([65023d0](https://github.com/chantouchsek/typeorm-naming-strategy/commit/65023d0))
+- **deps-dev:** Bump eslint from 10.7.0 to 10.8.1 ([0dae1db](https://github.com/chantouchsek/typeorm-naming-strategy/commit/0dae1db))
+- **deps-dev:** Bump @types/node from 26.1.1 to 26.2.0 ([ddd2cf1](https://github.com/chantouchsek/typeorm-naming-strategy/commit/ddd2cf1))
+- **deps-dev:** Bump @commitlint/cli from 21.2.1 to 21.2.4 ([e00c8bc](https://github.com/chantouchsek/typeorm-naming-strategy/commit/e00c8bc))
+- **deps-dev:** Bump prettier from 3.9.6 to 3.9.10 ([44b5d60](https://github.com/chantouchsek/typeorm-naming-strategy/commit/44b5d60))
+- **deps-dev:** Bump typeorm from 1.1.0 to 1.1.2 ([9cfd197](https://github.com/chantouchsek/typeorm-naming-strategy/commit/9cfd197))
+- **deps-dev:** Bump lint-staged from 17.3.0 to 17.6.0 ([59a5495](https://github.com/chantouchsek/typeorm-naming-strategy/commit/59a5495))
+- **deps-dev:** Bump rimraf from 6.1.3 to 6.1.4 ([4f47895](https://github.com/chantouchsek/typeorm-naming-strategy/commit/4f47895))
+- **deps-dev:** Bump eslint from 10.8.1 to 10.14.0 ([758f7ed](https://github.com/chantouchsek/typeorm-naming-strategy/commit/758f7ed))
+- **deps-dev:** Bump @antfu/eslint-config from 9.3.0 to 10.0.0 ([067bad3](https://github.com/chantouchsek/typeorm-naming-strategy/commit/067bad3))
+- **deps-dev:** Bump @types/node from 26.2.0 to 26.6.6 ([4516adf](https://github.com/chantouchsek/typeorm-naming-strategy/commit/4516adf))
+- **deps-dev:** Bump typeorm from 1.1.2 to 1.1.3 ([3910499](https://github.com/chantouchsek/typeorm-naming-strategy/commit/3910499))
+- **deps-dev:** Bump @commitlint/config-conventional ([619d6eb](https://github.com/chantouchsek/typeorm-naming-strategy/commit/619d6eb))
+- **deps-dev:** Bump eslint from 10.14.0 to 10.15.0 ([25e5a37](https://github.com/chantouchsek/typeorm-naming-strategy/commit/25e5a37))
+- **deps-dev:** Bump prettier from 3.9.10 to 3.10.1 ([e92a3e9](https://github.com/chantouchsek/typeorm-naming-strategy/commit/e92a3e9))
+- **deps-dev:** Bump lint-staged from 17.6.0 to 17.6.1 ([7d30275](https://github.com/chantouchsek/typeorm-naming-strategy/commit/7d30275))
+- **deps-dev:** Bump lint-staged from 17.6.1 to 17.6.2 ([9ed4d80](https://github.com/chantouchsek/typeorm-naming-strategy/commit/9ed4d80))
+- **deps-dev:** Bump @types/node from 26.6.6 to 26.6.11 ([3d3ad87](https://github.com/chantouchsek/typeorm-naming-strategy/commit/3d3ad87))
+- **deps-dev:** Bump vitest from 4.1.12 to 5.1.2 ([96d31af](https://github.com/chantouchsek/typeorm-naming-strategy/commit/96d31af))
+- **deps-dev:** Update vitest and related dependencies to latest versions ([9aab401](https://github.com/chantouchsek/typeorm-naming-strategy/commit/9aab401))
+
+### ❤️ Contributors
+
+- Touch ([@chantouchsek](https://github.com/chantouchsek))
+
 ## v3.0.0
 
 [compare changes](https://github.com/chantouchsek/typeorm-naming-strategy/compare/v2.0.19...v3.0.0)
