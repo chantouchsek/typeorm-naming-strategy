@@ -26,7 +26,8 @@ In the DB the `createdAt` field will be `created_at`
 ## Installation
 
 It's available as a [npm package](https://www.npmjs.com/package/typeorm-naming-strategy)
-Compatible with TypeORM `0.3.x` and `1.1.x`.
+Requires TypeORM `^1.0.0` and Node.js `^20.19.0 || ^22.13.0 || >=24.11.0`.
+For TypeORM 0.3, use version 3.0.2 of this library.
 
 ```sh
 npm install typeorm-naming-strategy --save
@@ -42,7 +43,7 @@ yarn add typeorm-naming-strategy
 
 ```ts
 import { DataSource } from 'typeorm'
-import SnakeNamingStrategy from 'typeorm-naming-strategy'
+import { SnakeNamingStrategy } from 'typeorm-naming-strategy'
 
 const dataSource = new DataSource({
   type: 'postgres',
@@ -56,9 +57,7 @@ await dataSource.initialize()
 Alternatively you can use it in combination with a `ormconfig.js`
 
 ```js
-// Use require instead of import
-// const SnakeNamingStrategy = require("typeorm-naming-strategy").SnakeNamingStrategy
-const SnakeNamingStrategy = require('typeorm-naming-strategy')
+const { SnakeNamingStrategy } = require('typeorm-naming-strategy')
 
 module.exports = {
   // ...
@@ -69,7 +68,7 @@ module.exports = {
 Or you can use it in combination with a `ormconfig.ts`
 
 ```ts
-import SnakeNamingStrategy from 'typeorm-naming-strategy'
+import { SnakeNamingStrategy } from 'typeorm-naming-strategy'
 
 module.exports = {
   // ...
