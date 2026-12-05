@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file. See [changelogen](https://github.com/unjs/changelogen) for commit guidelines.
 
+## v3.0.2
+
+[compare changes](https://github.com/chantouchsek/typeorm-naming-strategy/compare/v3.0.1...v3.0.2)
+
+### 🩹 Fixes
+
+- **deps:** Bump glob ([69e6a24](https://github.com/chantouchsek/typeorm-naming-strategy/commit/69e6a24))
+- **deps:** Bump the npm_and_yarn group across 1 directory with 2 updates ([97c3600](https://github.com/chantouchsek/typeorm-naming-strategy/commit/97c3600))
+
+### 🏡 Chore
+
+- **deps-dev:** Bump vite from 8.3.8 to 8.4.0 ([29503cc](https://github.com/chantouchsek/typeorm-naming-strategy/commit/29503cc))
+- **deps-dev:** Bump eslint from 10.15.0 to 10.16.0 ([4ae11ab](https://github.com/chantouchsek/typeorm-naming-strategy/commit/4ae11ab))
+- **deps-dev:** Bump @commitlint/config-conventional ([667bd37](https://github.com/chantouchsek/typeorm-naming-strategy/commit/667bd37))
+- **deps-dev:** Bump lint-staged from 17.6.2 to 17.6.3 ([5c7d2a2](https://github.com/chantouchsek/typeorm-naming-strategy/commit/5c7d2a2))
+- **deps-dev:** Bump @commitlint/cli from 21.2.4 to 21.3.0 ([cca98a8](https://github.com/chantouchsek/typeorm-naming-strategy/commit/cca98a8))
+
 ## v3.0.1
 
 [compare changes](https://github.com/chantouchsek/typeorm-naming-strategy/compare/v3.0.0...v3.0.1)
