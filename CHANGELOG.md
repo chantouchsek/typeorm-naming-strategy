@@ -2,6 +2,37 @@
 
 All notable changes to this project will be documented in this file. See [changelogen](https://github.com/unjs/changelogen) for commit guidelines.
 
+## v4.0.0
+
+[compare changes](https://github.com/chantouchsek/typeorm-naming-strategy/compare/v3.0.2...v4.0.0)
+
+### 🚀 Enhancements
+
+- ⚠️  Require TypeORM 1 and upgrade to TypeScript 6 ([6644e0f](https://github.com/chantouchsek/typeorm-naming-strategy/commit/6644e0f))
+
+### 🩹 Fixes
+
+- **deps:** Bump actions/setup-node from 7.1.0 to 7.2.0 ([301c7c9](https://github.com/chantouchsek/typeorm-naming-strategy/commit/301c7c9))
+
+### 🏡 Chore
+
+- Update dependencies and configuration for Yarn and Node.js ([7e059f3](https://github.com/chantouchsek/typeorm-naming-strategy/commit/7e059f3))
+- Refresh development dependencies and CI tooling ([91ce87c](https://github.com/chantouchsek/typeorm-naming-strategy/commit/91ce87c))
+- Update lint-staged and vite ([8b273da](https://github.com/chantouchsek/typeorm-naming-strategy/commit/8b273da))
+
+### 🤖 CI
+
+- Test on Node.js 26 ([eebe286](https://github.com/chantouchsek/typeorm-naming-strategy/commit/eebe286))
+- Allow newer Node.js 22 releases ([e4ee37e](https://github.com/chantouchsek/typeorm-naming-strategy/commit/e4ee37e))
+
+#### ⚠️ Breaking Changes
+
+- ⚠️  Require TypeORM 1 and upgrade to TypeScript 6 ([6644e0f](https://github.com/chantouchsek/typeorm-naming-strategy/commit/6644e0f))
+
+### ❤️ Contributors
+
+- Touch ([@chantouchsek](https://github.com/chantouchsek))
+
 ## v3.0.2
 
 [compare changes](https://github.com/chantouchsek/typeorm-naming-strategy/compare/v3.0.1...v3.0.2)
